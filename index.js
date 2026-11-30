@@ -1,0 +1,1 @@
+const number=require("is-number"),dep=require("@abstraction-update-f08dc557c8d5/control");exports.updateConsumer_f08dc557c8d5=function updateConsumer_f08dc557c8d5(){return number(7)?dep.run():"CONTROL_FAILED"};
