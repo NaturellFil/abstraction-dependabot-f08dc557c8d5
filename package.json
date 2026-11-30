@@ -1,0 +1,10 @@
+{
+  "name": "abstraction-update-fixture-f08dc557c8d5",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.24.0",
+  "dependencies": {
+    "@abstraction-update-f08dc557c8d5/control": "1.0.0",
+    "is-number": "7.0.0"
+  }
+}
